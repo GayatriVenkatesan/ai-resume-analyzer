@@ -1,0 +1,49 @@
+{
+  "resume_text": "Aarav Sharma\nEmail: aarav.sharma@example.com\nPhone: +91 9876543210\nEducation\nB.E. Computer Science Engineering, ABC Institute of Technology\nSkills\nPython, Java, JavaScript, React, FastAPI, SQL, MySQL, Git, GitHub, HTML, CSS\nProjects\nDeveloped an AI Resume Analyzer using React and FastAPI to parse resumes and generate ATS-style feedback.\nBuilt a Student Attendance System with Python and SQL to manage attendance records for 100 students.\nExperience\nCompleted a software development internship where I implemented REST APIs and debugged backend issues.\nCertifications\nPython Programming, Web Development Basics",
+  "parsed_resume": {
+    "education": [
+      "B.E. Computer Science Engineering, ABC Institute of Technology"
+    ],
+    "experience": [
+      "Completed a software development internship where I implemented REST APIs and debugged backend issues."
+    ],
+    "projects": [
+      "Developed an AI Resume Analyzer using React and FastAPI to parse resumes and generate ATS-style feedback.",
+      "Built a Student Attendance System with Python and SQL to manage attendance records for 100 students."
+    ],
+    "skills": [
+      "Python, Java, JavaScript, React, FastAPI, SQL, MySQL, Git, GitHub, HTML, CSS"
+    ],
+    "certifications": [
+      "Python Programming, Web Development Basics"
+    ],
+    "miscellaneous": [
+      "Email: aarav.sharma@example.com",
+      "Phone: +91 9876543210"
+    ]
+  },
+  "detected_skills": {
+    "programming_languages": [
+      "Python",
+      "Java",
+      "Javascript",
+      "SQL",
+      "HTML",
+      "CSS"
+    ],
+    "frontend": [
+      "React"
+    ],
+    "backend": [
+      "Fastapi"
+    ],
+    "databases": [
+      "Mysql"
+    ],
+    "devops": [
+      "Git",
+      "Github"
+    ]
+  },
+  "job_description": "We are looking for an entry-level IT Software Engineer with knowledge of Python, Java, JavaScript, React, FastAPI, SQL, MySQL, Git, GitHub, REST API, HTML, CSS, debugging, problem solving, and software development fundamentals."
+}
